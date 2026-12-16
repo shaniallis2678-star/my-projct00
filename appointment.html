@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Appointment - CityCare Hospital</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <span>Main Boulevard, G-8 Markaz, Islamabad | Open 24/7</span>
+      <span>Emergency: 051-1234567</span>
+    </div>
+    <!-- Responsive Header  -->
+    <header>
+      <a href="index.html" class="brand-logo">
+        <img
+          src="hospital-1_icon-icons.com_66068.svg"
+          alt="CityCare Hospital Logo"
+          class="logo-img"
+        />
+        <h2>CityCare Hospital</h2>
+      </a>
+      <button
+        class="menu-toggle"
+        onclick="toggleMobileMenu()"
+        aria-label="Toggle Menu"
+      >
+        &#9776;
+      </button>
+      <div class="nav-wrapper" id="navMenu">
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="departments.html">Departments</a>
+          <a href="insurance.html">Sehat Card</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-btns">
+          <a href="doctors.html" class="btn-blue">Find a Doctor</a>
+          <a href="appointment.html" class="btn">Book Appointment</a>
+          <button
+            type="button"
+            class="btn-dark"
+            id="darkModeBtn"
+            onclick="toggleDarkMode()"
+          >
+            &#127769; Dark
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="banner-appoint">
+      <h1>Schedule Your Visit Online</h1>
+      <p>
+        Schedule your visit in just a few steps by choosing your department,
+        selecting an available doctor and time slot, and sharing your contact
+        details so our care team can confirm your booking. Whether you need a
+        routine check-up, a specialist consultation, or a follow-up visit, our
+        front desk coordinates your request quickly and keeps your records
+        organized. Please arrive a few minutes early with any prior
+        prescriptions, test reports, or health card details, and call our
+        helpline directly if you have an urgent medical concern.
+      </p>
+    </div>
+    <div class="container">
+      <div class="two-col">
+        <!-- Left Form Column -->
+        <div class="form-card">
+          <h2>Book an OPD Appointment</h2>
+          <form id="appointmentForm">
+            <label>Patient Full Name *</label>
+            <input
+              type="text"
+              id="pName"
+              placeholder="Enter patient name"
+              required
+            />
+            <label>Mobile / WhatsApp Number *</label>
+            <input type="tel" id="pPhone" placeholder="03XX-XXXXXXX" required />
+            <label>Select Department *</label>
+            <select id="pDept" required>
+              <option value="">-- Choose Department --</option>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Gynecology">Gynecology</option>
+              <option value="Pediatrics">Pediatrics</option>
+              <option value="Orthopedics">Orthopedics</option>
+            </select>
+            <label>Preferred Date *</label>
+            <input type="date" id="pDate" required />
+            <label>Symptoms / Notes (Optional)</label>
+            <textarea
+              id="pNotes"
+              rows="3"
+              placeholder="Briefly describe your health concern"
+            ></textarea>
+            <button type="submit" class="btn" style="width: 100%">
+              Confirm Website Appointment
+            </button>
+            <button
+              type="button"
+              onclick="sendToWhatsApp()"
+              class="btn-wa"
+              style="width: 100%; margin-top: 10px"
+            >
+              Send Details via WhatsApp
+            </button>
+          </form>
+        </div>
+        <!-- Right Sidebar Column -->
+        <div
+          style="
+            flex: 1;
+            min-width: 250px;
+            background: #0a2540;
+            color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+          "
+        >
+          <img
+            src="images/desk.jpg"
+            alt="Appointment Help Desk"
+            class="card-img"
+          />
+          <h3>Need Urgent Help?</h3>
+          <p>
+            For immediate emergencies, call our 24/7 helpline at
+            <strong>051-1234567</strong>.
+          </p>
+          <hr style="border-color: #234; margin: 20px 0" />
+          <h4>Patient Guidelines:</h4>
+          <ul>
+            <li>Arrive 15 minutes before your slot.</li>
+            <li>Bring previous lab reports &amp; prescriptions.</li>
+            <li>Carry your CNIC / Sehat Card.</li>
+          </ul>
+          <a
+            href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20CityCare%20Hospital,
+%20I%20want%20to%20book%20an%20appointment."
+            target="_blank"
+            class="btn-wa"
+            style="width: 100%; margin-top: 15px"
+            >Direct WhatsApp Chat</a
+          >
+        </div>
+      </div>
+    </div>
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20CityCare%20Hospital,%20I%20need%20assistance."
+      target="_blank"
+      class="floating-wa"
+    >
+      WhatsApp Us
+    </a>
+    <!-- Global 4-Column Footer  -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <img
+              src="hospital-1_icon-icons.com_66068.svg"
+              alt="CityCare Hospital Logo"
+              class="footer-logo-img"
+            />
+            <h3>CityCare Hospital</h3>
+          </div>
+          <p>
+            Providing trusted 24/7 emergency, diagnostic, and specialist
+            healthcare services.
+          </p>
+          <!-- Social Media Icons (Inline SVG Elements) -->
+          <div class="social-links">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              aria-label="Facebook"
+              title="Facebook"
+            >
+              <span>Facebook</span>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              aria-label="Instagram"
+              title="Instagram"
+            >
+              <span>Instagram</span>
+            </a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              aria-label="Twitter"
+              title="Twitter"
+            >
+              <span>Twitter</span>
+            </a>
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              aria-label="YouTube"
+              title="YouTube"
+            >
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="doctors.html">Find a Doctor</a>
+          <a href="appointment.html">Book Appointment</a>
+        </div>
+        <div class="footer-col">
+          <h4>Departments</h4>
+          <a href="departments.html">Cardiology</a>
+          <a href="departments.html">Gynecology</a>
+          <a href="departments.html">Pediatrics</a>
+          <a href="insurance.html">Sehat Card Panel</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <p>Plot 14, Main Boulevard, G-8 Markaz, Islamabad</p>
+          <p>Emergency: 051-1234567</p>
+          <p>Email: info@citycarehospital.pk</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 CityCare Hospital. All Rights Reserved.Created By Ehtisham
+        Ilyas And M.Usman Ali(DIT-2026)
+      </div>
+    </footer>
+    <!-- Mobile Menu & JavaScript Dark Mode Script -->
+    <script>
+      function toggleMobileMenu() {
+        document.getElementById("navMenu").classList.toggle("active");
+      }
+      function toggleDarkMode() {
+        document.body.classList.toggle("dark-mode");
+        const isDark = document.body.classList.contains("dark-mode");
+        localStorage.setItem("citycare-theme", isDark ? "dark" : "light");
+        document.getElementById("darkModeBtn").innerHTML = isDark
+          ? "&#9728; Light"
+          : "&#127769; Dark";
+      }
+      // Apply saved theme across all pages automatically
+      window.addEventListener("DOMContentLoaded", () => {
+        if (localStorage.getItem("citycare-theme") === "dark") {
+          document.body.classList.add("dark-mode");
+          const btn = document.getElementById("darkModeBtn");
+          if (btn) btn.innerHTML = "&#9728; Light";
+        }
+      });
+    </script>
+    <script>
+      function sendToWhatsApp() {
+        const hospitalNumber = "923001234567";
+        const name = document.getElementById("pName").value;
+        const phone = document.getElementById("pPhone").value;
+        const dept = document.getElementById("pDept").value;
+        const date = document.getElementById("pDate").value;
+        const notes = document.getElementById("pNotes").value;
+        if (!name || !phone || !dept || !date) {
+          alert("Please fill all required (*) fields first.");
+          return;
+        }
+        const msg =
+          `*New Appointment Request - CityCare Hospital*%0A` +
+          `*Name:* ${name}%0A*Phone:* ${phone}%0A` +
+          `*Department:* ${dept}%0A*Date:* ${date}%0A*Notes:* ${notes || "None"}`;
+        window.open(`https://wa.me/${hospitalNumber}?text=${msg}`, "_blank");
+      }
+    </script>
+  </body>
+</html>
