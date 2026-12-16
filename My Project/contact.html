@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - CityCare Hospital</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Top Utility Bar -->
+    <div class="top-bar">
+      <span>Main Boulevard, G-8 Markaz, Islamabad | Open 24/7</span>
+      <span>Emergency: 051-1234567</span>
+    </div>
+    <!-- Responsive Header with Dark Mode Toggle -->
+    <header>
+      <a href="index.html" class="brand-logo">
+        <img
+          src="hospital-1_icon-icons.com_66068.svg"
+          alt="CityCare Hospital Logo"
+          class="logo-img"
+        />
+        <h2>CityCare Hospital</h2>
+      </a>
+      <button
+        class="menu-toggle"
+        onclick="toggleMobileMenu()"
+        aria-label="Toggle Menu"
+      >
+        &#9776;
+      </button>
+      <div class="nav-wrapper" id="navMenu">
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="departments.html">Departments</a>
+          <a href="insurance.html">Sehat Card</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-btns">
+          <a href="doctors.html" class="btn-blue">Find a Doctor</a>
+          <a href="appointment.html" class="btn">Book Appointment</a>
+          <button
+            type="button"
+            class="btn-dark"
+            id="darkModeBtn"
+            onclick="toggleDarkMode()"
+          >
+            &#127769; Dark
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="banner-contact">
+      <h1>Contact Us</h1>
+      <p>
+        We’re here to help you book appointments, check insurance or panel
+        coverage, get directions, or share feedback—call our front desk for
+        immediate assistance or send a message using the form below. For medical
+        emergencies, please visit our emergency department directly or dial your
+        local emergency number rather than waiting for an online reply. Our care
+        coordinators aim to respond to non-urgent inquiries during regular
+        operating hours.
+      </p>
+    </div>
+    <div class="container">
+      <div class="grid">
+        <div class="card-box-aa">
+          <img
+            src="images/location.gif"
+            alt="Hospital Location"
+            class="card-img"
+          />
+          <h3>Address</h3>
+          <p>Plot 14, Main Boulevard, G-8 Markaz, Islamabad</p>
+        </div>
+        <div class="card-box-aa">
+          <img
+            src="images/telephone.gif"
+            alt="Emergency Helpline"
+            class="card-img"
+          />
+          <h3>Phone Numbers</h3>
+          <p>Emergency: 051-1234567<br />Reception: 051-7654321</p>
+        </div>
+        <div class="card-box-aa">
+          <img
+            src="images/email-01.gif"
+            alt="Email and Hours"
+            class="card-img"
+          />
+          <h3>Email &amp; Hours</h3>
+          <p>info@citycarehospital.pk<br />Emergency: Open 24/7</p>
+        </div>
+      </div>
+      <div class="two-col" style="margin-top: 35px">
+        <div style="flex: 1; min-width: 280px">
+          <h2>Send Us a Message</h2>
+          <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="tel" placeholder="Phone Number" required />
+            <input type="text" placeholder="Subject" />
+            <textarea
+              rows="4"
+              placeholder="Your Message or Inquiry"
+              required
+            ></textarea>
+            <button type="submit" class="btn-blue">Send Message</button>
+          </form>
+        </div>
+        <div style="flex: 1; min-width: 280px">
+          <h2>Find Us on Google Maps</h2>
+          <!-- Live Embedded Google Map (G-8 Markaz, Islamabad) -->
+          <iframe
+            class="map-frame"
+            src="https://www.google.com/maps?q=G-8+Markaz,+Islamabad,+Pakistan&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="CityCare Hospital Location"
+          >
+          </iframe>
+        </div>
+      </div>
+    </div>
+    <!-- Floating WhatsApp Button -->
+    <a
+      href="https://wa.me/923001234567?text=Assalam-o-Alaikum%20CityCare%20Hospital,%20I%20need%20assistance."
+      target="_blank"
+      class="floating-wa"
+    >
+      WhatsApp Us
+    </a>
+    <!-- Global 4-Column Footer with Logo & SVG Social Icons -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <img
+              src="hospital-1_icon-icons.com_66068.svg"
+              alt="CityCare Hospital Logo"
+              class="footer-logo-img"
+            />
+            <h3>CityCare Hospital</h3>
+          </div>
+          <p>
+            Providing trusted 24/7 emergency, diagnostic, and specialist
+            healthcare services.
+          </p>
+          <!-- Social Media Icons (Inline SVG Elements) -->
+          <div class="social-links">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              aria-label="Facebook"
+              title="Facebook"
+            >
+              <span>Facebook</span>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              aria-label="Instagram"
+              title="Instagram"
+            >
+              <span>Instagram</span>
+            </a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              aria-label="Twitter"
+              title="Twitter"
+            >
+              <span>Twitter</span>
+            </a>
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              aria-label="YouTube"
+              title="YouTube"
+            >
+              <span>YouTube</span>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="doctors.html">Find a Doctor</a>
+          <a href="appointment.html">Book Appointment</a>
+        </div>
+        <div class="footer-col">
+          <h4>Departments</h4>
+          <a href="departments.html">Cardiology</a>
+          <a href="departments.html">Gynecology</a>
+          <a href="departments.html">Pediatrics</a>
+          <a href="insurance.html">Sehat Card Panel</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <p>Plot 14, Main Boulevard, G-8 Markaz, Islamabad</p>
+          <p>Emergency: 051-1234567</p>
+          <p>Email: info@citycarehospital.pk</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 CityCare Hospital. All Rights Reserved.Created By Ehtisham
+        Ilyas And M.Usman Ali(DIT-2026)
+      </div>
+    </footer>
+    <!-- Mobile Menu & JavaScript Dark Mode Script -->
+    <script>
+      function toggleMobileMenu() {
+        document.getElementById("navMenu").classList.toggle("active");
+      }
+      function toggleDarkMode() {
+        document.body.classList.toggle("dark-mode");
+        const isDark = document.body.classList.contains("dark-mode");
+        localStorage.setItem("citycare-theme", isDark ? "dark" : "light");
+        document.getElementById("darkModeBtn").innerHTML = isDark
+          ? "&#9728; Light"
+          : "&#127769; Dark";
+      }
+      // Apply saved theme across all pages automatically
+      window.addEventListener("DOMContentLoaded", () => {
+        if (localStorage.getItem("citycare-theme") === "dark") {
+          document.body.classList.add("dark-mode");
+          const btn = document.getElementById("darkModeBtn");
+          if (btn) btn.innerHTML = "&#9728; Light";
+        }
+      });
+    </script>
+  </body>
+</html>
